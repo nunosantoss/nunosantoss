@@ -1,7 +1,5 @@
 # Hey there, I'm Nuno 👋
 
-Full-stack developer in Braga, Portugal. I work at [F3M](https://www.f3m.pt/), where I build and untangle social-economy software in React and .NET. On the side, I take on freelance projects.
-
 [nunosantos.dev](https://nunosantos.dev) · [LinkedIn](https://www.linkedin.com/in/nunosantoss/)
 
 ---
